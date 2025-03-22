@@ -1,0 +1,30 @@
+.date-time {
+	position: absolute;
+	height: 13vw;
+	bottom: 0;
+	left: 0;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin-top: 10px;
+	flex-direction: column;
+	backdrop-filter: blur(10px);
+	color: whitesmoke;
+	background-color: rgba(7, 7, 7, 0.5);
+	margin: 15px;
+	border-radius: 10px;
+	padding: 10px;
+	box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.5);
+	border: 1px solid rgb(53, 52, 52);
+	> .time {
+		font-size: 10vw;
+		font-weight: 600;
+		> .ampm {
+			font-size: 2vw;
+		}
+	}
+	.date {
+		font-size: 1.2vw;
+		margin-bottom: 15px;
+	}
+}
